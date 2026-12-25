@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Virtual environments (each computer creates and activates its own)
+.venv/
+venv/
+env/
+
+# Editors and IDEs
+.idea/
+.vscode/
+*.swp
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Build output and local screenshots
+build/
+dist/
+*.spec
+build_preview.png
